@@ -1,4 +1,4 @@
-cli.pyw config --stdin << EOF
+//?cli.pyw config --stdin << EOF ?? {},
 {
    "name": "Your Magisk Repo",
    "base_url": "https://you.github.io/magisk-modules-repo/",
@@ -6,4 +6,4 @@ cli.pyw config --stdin << EOF
    "enable_log": true,
    "log_dir": "log"
 }
-EOF
+//EOF
